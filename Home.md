@@ -1,4 +1,4 @@
-# Ixia Day 2022 Docker Workshop
+# Ixia Day 2024 Docker Workshop
 
 ## Nevoi/use-case-uri
 
@@ -16,6 +16,6 @@ Welcome to the Ixia-day-2022-docker wiki!
 
 ## Platforma interactivă:
 
-Dacă vreți să urmați demoul odată cu noi, puteți să vă autentificați pe platforma [guacamole.grid.pub.ro](guacamole.grid.pub.ro) folosind contul `tmp_stud10` și parola `ixiaday2021`.
+Dacă vreți să urmați demoul odată cu noi, puteți să vă autentificați pe platforma [guacamole.grid.pub.ro](guacamole.grid.pub.ro) folosind contul `tmp_stud10` și parola `ixiaday2024`.
 
 Odată autentificați, vă puteți conecta la o mașină virtuală. Dacă după numele mașinii virtuale apare șirul de caractere `Currently in use by 1 user`, asta înseamnă că cineva este deja conectat la mașina respectivă. Va rugăm să folosiți mașini virtuale la care nu este deja conectat cineva.
